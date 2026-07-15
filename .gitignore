@@ -1,0 +1,31 @@
+## .NET
+bin/
+obj/
+*.user
+*.suo
+*.cache
+.vs/
+
+## Logs
+logs/
+*.log
+
+## Docker
+.dockerignore
+
+## Environment / secrets
+.env
+appsettings.*.local.json
+appsettings.Development.json
+
+## OS
+.DS_Store
+Thumbs.db
+
+## NuGet
+*.nupkg
+.nuget/
+
+## Test results
+TestResults/
+coverage/
